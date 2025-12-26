@@ -1,0 +1,7 @@
+int x;
+int y;
+cin>>x>>y;
+int z=x-y;
+z=z+2;
+cout<<z<<endl;
+cout<<(x+y)*z<<endl;

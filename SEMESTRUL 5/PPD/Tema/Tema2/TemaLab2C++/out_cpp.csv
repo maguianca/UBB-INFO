@@ -1,0 +1,891 @@
+Categorie,P,Nr rulari,Timp mediu (ns)
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,8897
+Thread Vertical,2,10,2745430
+Thread Orizontal,2,10,2885590
+Thread Block,2,10,2974300
+Thread Delta,2,10,4221920
+Secvential,4,10,8897
+Thread Vertical,4,10,2828960
+Thread Orizontal,4,10,2869370
+Thread Block,4,10,2988200
+Thread Delta,4,10,3725160
+Secvential,8,10,8897
+Thread Vertical,8,10,2852040
+Thread Orizontal,8,10,3270700
+Thread Block,8,10,3564330
+Thread Delta,8,10,4415120
+Secvential,16,10,8897
+Thread Vertical,16,10,3495380
+Thread Orizontal,16,10,3230600
+Thread Block,16,10,3795860
+Thread Delta,16,10,4286240
+Secvential,2,10,8897
+Thread Vertical,2,10,2557290
+Thread Orizontal,2,10,2556690
+Thread Block,2,10,2227430
+Thread Delta,2,10,3441140
+Secvential,4,10,8897
+Thread Vertical,4,10,2953590
+Thread Orizontal,4,10,2874380
+Thread Block,4,10,3083210
+Thread Delta,4,10,3766890
+Secvential,8,10,8897
+Thread Vertical,8,10,3445500
+Thread Orizontal,8,10,3560890
+Thread Block,8,10,3550510
+Thread Delta,8,10,4442830
+Secvential,16,10,8897
+Thread Vertical,16,10,3672340
+Thread Orizontal,16,10,3756360
+Thread Block,16,10,4621560
+Thread Delta,16,10,4832520
+Secvential,2,10,2128180
+Thread Vertical,2,10,2472700
+Thread Orizontal,2,10,2260310
+Thread Block,2,10,2135570
+Thread Delta,2,10,3587530
+Secvential,4,10,2029980
+Thread Vertical,4,10,2836750
+Thread Orizontal,4,10,2656810
+Thread Block,4,10,2615810
+Thread Delta,4,10,3627300
+Secvential,8,10,2225740
+Thread Vertical,8,10,2988170
+Thread Orizontal,8,10,3104380
+Thread Block,8,10,2844910
+Thread Delta,8,10,3716510
+Secvential,16,10,2115050
+Thread Vertical,16,10,2884590
+Thread Orizontal,16,10,2698260
+Thread Block,16,10,3075920
+Thread Delta,16,10,4326670
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,2,10,134934160
+Thread Vertical,2,10,113792040
+Thread Orizontal,2,10,111900410
+Thread Block,2,10,79484040
+Thread Delta,2,10,115462740
+Secvential,4,10,144266470
+Thread Vertical,4,10,100639050
+Thread Orizontal,4,10,111864280
+Thread Block,4,10,116015870
+Thread Delta,4,10,115363450
+Secvential,8,10,194638720
+Thread Vertical,8,10,130695890
+Thread Orizontal,8,10,138575710
+Thread Block,8,10,121771100
+Thread Delta,8,10,152907300
+Secvential,16,10,214862970
+Thread Vertical,16,10,121356750
+Thread Orizontal,16,10,121539340
+Thread Block,16,10,121740150
+Thread Delta,16,10,141945180
+Secvential,2,10,2578660
+Thread Vertical,2,10,3718490
+Thread Orizontal,2,10,2840500
+Thread Block,2,10,2647770
+Thread Delta,2,10,2863930
+Secvential,4,10,2590480
+Thread Vertical,4,10,4288090
+Thread Orizontal,4,10,3197770
+Thread Block,4,10,2939900
+Thread Delta,4,10,3256600
+Secvential,8,10,2396880
+Thread Vertical,8,10,3781400
+Thread Orizontal,8,10,3097230
+Thread Block,8,10,3003760
+Thread Delta,8,10,2975060
+Secvential,16,10,2444670
+Thread Vertical,16,10,4472440
+Thread Orizontal,16,10,3464850
+Thread Block,16,10,3262540
+Thread Delta,16,10,3354750
+Secvential,2,10,22075740
+Thread Vertical,2,10,20702130
+Thread Orizontal,2,10,20620770
+Thread Block,2,10,17715160
+Thread Delta,2,10,19703020
+Secvential,4,10,22800900
+Thread Vertical,4,10,20068970
+Thread Orizontal,4,10,19335990
+Thread Block,4,10,20318230
+Thread Delta,4,10,21315900
+Secvential,8,10,23082320
+Thread Vertical,8,10,20299160
+Thread Orizontal,8,10,19050420
+Thread Block,8,10,19142200
+Thread Delta,8,10,21042350
+Secvential,16,10,22523660
+Thread Vertical,16,10,20914510
+Thread Orizontal,16,10,20223850
+Thread Block,16,10,19138750
+Thread Delta,16,10,20382530
+Secvential,2,10,22882120
+Thread Vertical,2,10,20684460
+Thread Orizontal,2,10,21187660
+Thread Block,2,10,18298350
+Thread Delta,2,10,21659780
+Secvential,4,10,22760250
+Thread Vertical,4,10,19822490
+Thread Orizontal,4,10,19460000
+Thread Block,4,10,19489040
+Thread Delta,4,10,19584970
+Secvential,8,10,25134670
+Thread Vertical,8,10,32150890
+Thread Orizontal,8,10,20059720
+Thread Block,8,10,19252270
+Thread Delta,8,10,20380950
+Secvential,16,10,23231760
+Thread Vertical,16,10,27343310
+Thread Orizontal,16,10,19582230
+Thread Block,16,10,20265880
+Thread Delta,16,10,21325780
+Secvential,2,10,22868690
+Thread Vertical,2,10,21439820
+Thread Orizontal,2,10,19968620
+Thread Block,2,10,18105570
+Thread Delta,2,10,20600090
+Secvential,4,10,24530420
+Thread Vertical,4,10,20775650
+Thread Orizontal,4,10,20322770
+Thread Block,4,10,20992400
+Thread Delta,4,10,21749520
+Secvential,8,10,25652750
+Thread Vertical,8,10,20550170
+Thread Orizontal,8,10,19854280
+Thread Block,8,10,19527450
+Thread Delta,8,10,21602730
+Secvential,16,10,23632700
+Thread Vertical,16,10,20621840
+Thread Orizontal,16,10,20681020
+Thread Block,16,10,21097540
+Thread Delta,16,10,22112860
+Secvential,2,10,13595221550
+Thread Vertical,2,10,10760270450
+Thread Orizontal,2,10,10497071270
+Thread Block,2,10,7594454760
+Thread Delta,2,10,10980691760
+Secvential,4,10,12158244070
+Thread Vertical,4,10,8094153670
+Thread Orizontal,4,10,8015280290
+Thread Block,4,10,8420157760
+Thread Delta,4,10,8486712490
+Secvential,8,10,12779495580
+Thread Vertical,8,10,8118829120
+Thread Orizontal,8,10,8041875210
+Thread Block,8,10,7612704070
+Thread Delta,8,10,8705104790
+Secvential,16,10,15623980390
+Thread Vertical,16,10,8916666840
+Thread Orizontal,16,10,9045401030
+Thread Block,16,10,8254955990
+Thread Delta,16,10,11366696670
+Secvential,4,10,12711410010
+Thread Vertical,4,10,8115079710
+Thread Orizontal,4,10,8104451080
+Thread Block,4,10,8030704700
+Thread Delta,4,10,8380488700
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,2,10,62236610
+Thread Vertical,2,10,34978120
+Thread Orizontal,2,10,33231710
+Thread Block,2,10,16244260
+Thread Delta,2,10,34950190
+Secvential,4,10,64267710
+Thread Vertical,4,10,18690100
+Thread Orizontal,4,10,18611090
+Thread Block,4,10,18436380
+Thread Delta,4,10,22719370
+Secvential,8,10,69566170
+Thread Vertical,8,10,17949050
+Thread Orizontal,8,10,22733460
+Thread Block,8,10,14060060
+Thread Delta,8,10,21299420
+Secvential,16,10,69446060
+Thread Vertical,16,10,13906150
+Thread Orizontal,16,10,14901180
+Thread Block,16,10,13565600
+Thread Delta,16,10,22739110
+Secvential,2,10,5669380
+Thread Vertical,2,10,4503470
+Thread Orizontal,2,10,3840460
+Thread Block,2,10,2657500
+Thread Delta,2,10,4088950
+Secvential,4,10,6118650
+Thread Vertical,4,10,2488530
+Thread Orizontal,4,10,2938750
+Thread Block,4,10,3231400
+Thread Delta,4,10,3254640
+Secvential,8,10,5992750
+Thread Vertical,8,10,2691500
+Thread Orizontal,8,10,3297750
+Thread Block,8,10,2916770
+Thread Delta,8,10,3708160
+Secvential,16,10,6256060
+Thread Vertical,16,10,3417710
+Thread Orizontal,16,10,3132260
+Thread Block,16,10,3875190
+Thread Delta,16,10,4380280
+Secvential,2,10,5811550
+Thread Vertical,2,10,3506470
+Thread Orizontal,2,10,3679710
+Thread Block,2,10,2519010
+Thread Delta,2,10,4099210
+Secvential,4,10,5851530
+Thread Vertical,4,10,2575890
+Thread Orizontal,4,10,2827390
+Thread Block,4,10,3151180
+Thread Delta,4,10,2758050
+Secvential,8,10,6215700
+Thread Vertical,8,10,2598480
+Thread Orizontal,8,10,3314860
+Thread Block,8,10,2837240
+Thread Delta,8,10,3862060
+Secvential,16,10,6360110
+Thread Vertical,16,10,3202890
+Thread Orizontal,16,10,3496680
+Thread Block,16,10,3711580
+Thread Delta,16,10,4537310
+Secvential,2,10,16795340
+Thread Vertical,2,10,5048870
+Thread Orizontal,2,10,5219480
+Thread Block,2,10,3297380
+Thread Delta,2,10,6403820
+Secvential,4,10,17622690
+Thread Vertical,4,10,3376060
+Thread Orizontal,4,10,3135600
+Thread Block,4,10,3661200
+Thread Delta,4,10,3911800
+Secvential,8,10,16885970
+Thread Vertical,8,10,3601440
+Thread Orizontal,8,10,3432110
+Thread Block,8,10,3346120
+Thread Delta,8,10,4535870
+Secvential,16,10,14910530
+Thread Vertical,16,10,4060190
+Thread Orizontal,16,10,3775560
+Thread Block,16,10,4315630
+Thread Delta,16,10,4764820
+Secvential,2,10,6217573780
+Thread Vertical,2,10,3375106240
+Thread Orizontal,2,10,3521224470
+Thread Block,2,10,1678323560
+Thread Delta,2,10,3769746960
+Secvential,4,10,7139501870
+Thread Vertical,4,10,2674070490
+Thread Orizontal,4,10,2795536760
+Thread Block,4,10,2470526150
+Thread Delta,4,10,3420221880
+Secvential,8,10,7054653370
+Thread Vertical,8,10,1769025440
+Thread Orizontal,8,10,1892605410
+Thread Block,8,10,1637482740
+Thread Delta,8,10,2444714640
+Secvential,16,10,6607115960
+Thread Vertical,16,10,1040765110
+Thread Orizontal,16,10,1136548750
+Thread Block,16,10,1026480010
+Thread Delta,16,10,1699829330
+Secvential,2,10,15520
+Thread Vertical,2,10,329090
+Thread Orizontal,2,10,274180
+Thread Block,2,10,802220
+Thread Delta,2,10,291650
+Secvential,4,10,16060
+Thread Vertical,4,10,417600
+Thread Orizontal,4,10,374990
+Thread Block,4,10,945080
+Thread Delta,4,10,375140
+Secvential,8,10,15420
+Thread Vertical,8,10,564270
+Thread Orizontal,8,10,613110
+Thread Block,8,10,1170070
+Thread Delta,8,10,555860
+Secvential,16,10,18480
+Thread Vertical,16,10,746310
+Thread Orizontal,16,10,671750
+Thread Block,16,10,1599180
+Thread Delta,16,10,990170
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0
+Secvential,2,10,0
+Thread Vertical,2,10,0
+Thread Orizontal,2,10,0
+Thread Block,2,10,0
+Thread Delta,2,10,0
+Secvential,4,10,0
+Thread Vertical,4,10,0
+Thread Orizontal,4,10,0
+Thread Block,4,10,0
+Thread Delta,4,10,0
+Secvential,8,10,0
+Thread Vertical,8,10,0
+Thread Orizontal,8,10,0
+Thread Block,8,10,0
+Thread Delta,8,10,0
+Secvential,16,10,0
+Thread Vertical,16,10,0
+Thread Orizontal,16,10,0
+Thread Block,16,10,0
+Thread Delta,16,10,0

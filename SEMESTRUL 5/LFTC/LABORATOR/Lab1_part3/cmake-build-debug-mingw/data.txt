@@ -1,0 +1,13 @@
+int main() {
+    float pi=3.14;
+    float aria;
+    float perimetru;
+    float raza;
+    cin>> raza;
+    int a;
+    for(a=1;a<1;a=a+1){raza=raza+1;}
+    perimetru = 2*pi*raza;
+    aria=raza*raza*pi;
+    cout<<perimetru;
+    cout<<aria;
+}

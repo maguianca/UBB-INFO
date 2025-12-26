@@ -1,0 +1,5 @@
+S->aAB
+A->a
+S->bB
+B->c
+A->cA

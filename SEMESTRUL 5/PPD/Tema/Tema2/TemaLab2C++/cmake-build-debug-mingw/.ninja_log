@@ -1,0 +1,16 @@
+# ninja log v5
+1	270	7831051388091532	build.ninja	379c3cbec1cc5a04
+509	671	7825294198156494	TemaLab1C__.exe	f6996ee2f0a9f639
+3	468	7831041242667170	CMakeFiles/Dynamic.dir/Dynamic/Sequential.cpp.obj	5264c49184f52393
+466	637	7831041550995013	Dynamic.exe	a0d7e563112a8371
+3	465	7831041549550562	CMakeFiles/Dynamic.dir/Dynamic/main.cpp.obj	2426e2dea62c0d4a
+13	571	7831041243652344	CMakeFiles/Dynamic.dir/Dynamic/Horizontal.cpp.obj	5741d1acfc9e3cb2
+15	1400	7835109610319005	CMakeFiles/Dynamic.dir/Dynamic/Sequential.cpp.obj	fff83323506228dd
+5	1504	7835109611607903	CMakeFiles/Dynamic.dir/Dynamic/main.cpp.obj	c74faa53920524b5
+30	1746	7835109613995617	CMakeFiles/Dynamic.dir/Dynamic/Horizontal.cpp.obj	93900e027f03ec39
+22	1001	7835119818278159	CMakeFiles/Dynamic.dir/Dynamic/main.cpp.obj	c74faa53920524b5
+14	531	7835192897719054	CMakeFiles/Dynamic.dir/Dynamic/Sequential.cpp.obj	fff83323506228dd
+3	587	7835192898280603	CMakeFiles/Dynamic.dir/Dynamic/main.cpp.obj	c74faa53920524b5
+4	533	7835214994622986	CMakeFiles/Dynamic.dir/Dynamic/Sequential.cpp.obj	fff83323506228dd
+12	488	7835215151033093	CMakeFiles/Dynamic.dir/Dynamic/Sequential.cpp.obj	fff83323506228dd
+3	539	7835215151552552	CMakeFiles/Dynamic.dir/Dynamic/main.cpp.obj	c74faa53920524b5

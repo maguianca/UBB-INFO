@@ -1,0 +1,21 @@
+# Visual Studio fișiere temporare
+.vs/
+*.ipch
+*.aps
+*.user
+*.opendb
+*.pdb
+*.exe
+*.dll
+
+# Foldere de compilare
+[Bb]in/
+[Oo]bj/
+
+# Arhive (dacă vrei să nu urci zip-uri)
+*.zip
+# Ignore PPD large data/output files and CMake builds
+**/cmake-build-*/
+**/configuratie_*.txt
+**/result_*.txt
+**/output_*.txt

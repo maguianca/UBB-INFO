@@ -1,0 +1,8 @@
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/Lab1.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/Problema1.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/Problema2.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/Problema3.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/Eroare1.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/Eroare2.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/edit_cache.dir
+C:/LFTC/Lab1/cmake-build-debug-mingw/CMakeFiles/rebuild_cache.dir

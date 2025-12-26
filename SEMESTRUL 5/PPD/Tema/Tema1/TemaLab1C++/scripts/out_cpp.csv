@@ -1,0 +1,9 @@
+Categorie,P,Nr rulari,Timp mediu (ns)
+Secvential,2,10,0
+Thread Orizontal,2,10,0
+Secvential,4,10,0
+Thread Orizontal,4,10,0
+Secvential,8,10,0
+Thread Orizontal,8,10,0
+Secvential,16,10,0
+Thread Orizontal,16,10,0

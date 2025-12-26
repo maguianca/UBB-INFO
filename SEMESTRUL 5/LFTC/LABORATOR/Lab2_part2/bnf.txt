@@ -1,0 +1,16 @@
+<automat_finit_fisier>::=<numar_stari> <stari> <numar_alfabet> <alfabet> <numar_tranzitii> <tranzitii> <stare_inceput> <numar_stari_finale> <stari_finale>
+
+<numar_stari>::=CONST
+<numar_alfabet>::=CONST
+<numar_tranzitii>::=CONST
+<numar_stari_finale>::=CONST
+
+<stari>::=<stare>|<stare> <stari>
+<tranzitii>::=<tranzitie>|<tranzitie> <tranzitii>
+<stari_finale>::=<stare_finala>|<stare_finala> <stari_finale>
+<alfabet>::=<caracter>|<caracter> <alfabet>
+
+<stare>::= q0|.....
+<stare_finala>::=q0|q1....
+<caracter>::=a|b|..|@|..|0|1|...
+<tranzitie>::= <stare> <caracter> <stare>

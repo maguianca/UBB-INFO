@@ -1,0 +1,2 @@
+﻿  Examen_Sablon.cpp
+C:\PPD\MPI\Exemple\Examen_Sablon\Examen_Sablon\Examen_Sablon.cpp(5,10): error C1083: Cannot open include file: 'mpi.h': No such file or directory

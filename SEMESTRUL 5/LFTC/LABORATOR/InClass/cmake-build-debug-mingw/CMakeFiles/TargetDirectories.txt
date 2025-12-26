@@ -1,0 +1,3 @@
+C:/LFTC/InClass/cmake-build-debug-mingw/CMakeFiles/Lab1_part2.dir
+C:/LFTC/InClass/cmake-build-debug-mingw/CMakeFiles/edit_cache.dir
+C:/LFTC/InClass/cmake-build-debug-mingw/CMakeFiles/rebuild_cache.dir

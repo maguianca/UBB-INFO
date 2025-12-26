@@ -1,0 +1,3 @@
+C:/LFTC/Lab6/cmake-build-debug-mingw/CMakeFiles/Lab6.dir
+C:/LFTC/Lab6/cmake-build-debug-mingw/CMakeFiles/edit_cache.dir
+C:/LFTC/Lab6/cmake-build-debug-mingw/CMakeFiles/rebuild_cache.dir

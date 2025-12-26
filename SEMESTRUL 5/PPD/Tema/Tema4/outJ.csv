@@ -1,0 +1,12 @@
+Type,NOOfReaderThreads,NOOfWriterThreads,Time
+sequential,,,Infinity
+sequential,,,101.50818
+parallel,4,1,45.69065
+parallel,4,1,58.28426
+parallel,8,1,59.93519
+parallel,16,1,49.51456
+parallel,4,2,45.7454
+parallel,8,2,53.09653
+parallel,16,2,58.74871
+sequential,,,87.06906
+sequential,,,99.52746

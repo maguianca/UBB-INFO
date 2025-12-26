@@ -1,0 +1,7 @@
+﻿  Secvential.cpp
+C:\PPD\MPI\Test213_2\Lab3\Secvential.cpp(36,46): warning C4018: '<': signed/unsigned mismatch
+C:\PPD\MPI\Test213_2\Lab3\Secvential.cpp(37,47): warning C4018: '<': signed/unsigned mismatch
+  Test.cpp
+  Varianta1.cpp
+  Generating Code...
+  Lab3.vcxproj -> C:\PPD\MPI\Test213_2\Debug\Lab3.exe

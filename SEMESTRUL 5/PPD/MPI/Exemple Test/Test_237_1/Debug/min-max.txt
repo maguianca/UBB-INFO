@@ -1,0 +1,2 @@
+Min global 10
+Max global 30

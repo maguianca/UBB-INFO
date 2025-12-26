@@ -1,0 +1,3 @@
+﻿  Examen_Sablon.cpp
+C:\PPD\MPI\Exemple\234\Examen_Sablon\Examen_Sablon.cpp(23,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Examen_Sablon.vcxproj -> C:\PPD\MPI\Exemple\234\Debug\Examen_Sablon.exe

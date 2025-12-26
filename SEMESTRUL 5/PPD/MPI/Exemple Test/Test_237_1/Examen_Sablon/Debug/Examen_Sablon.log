@@ -1,0 +1,4 @@
+﻿  Examen_Sablon.cpp
+C:\PPD\MPI\Exemple\Test_237_1\Examen_Sablon\Examen_Sablon.cpp(21,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\PPD\MPI\Exemple\Test_237_1\Examen_Sablon\Examen_Sablon.cpp(100,16): warning C4101: 'n': unreferenced local variable
+  Examen_Sablon.vcxproj -> C:\PPD\MPI\Exemple\Test_237_1\Debug\Examen_Sablon.exe

@@ -1,0 +1,3 @@
+C:/PPD/Tema/TemaCuda/cmake-build-debug-mingw/CMakeFiles/TemaCuda.dir
+C:/PPD/Tema/TemaCuda/cmake-build-debug-mingw/CMakeFiles/edit_cache.dir
+C:/PPD/Tema/TemaCuda/cmake-build-debug-mingw/CMakeFiles/rebuild_cache.dir

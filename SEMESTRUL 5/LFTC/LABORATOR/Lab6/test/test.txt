@@ -1,0 +1,6 @@
+int a;
+int b;
+int c;
+cin>>a>>b>>c;
+int z=a+b+3*4+c-1;
+cout<<z<<endl;

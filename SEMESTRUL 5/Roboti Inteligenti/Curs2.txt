@@ -1,0 +1,24 @@
+mkdir workspace_..
+access directory
+mkdir src
+cd src
+catkin_make
+
+
+
+catkin_create_pkg "nume" module
+ex. create_pkg eu_pkg naspy std_msgs
+
+#!/usr/bin/env python3    (nu e nevoie sa rulam python3 file) (robotul ruleaza fisierul (./file) de aceea e necesar
+
+
+comanda => ros  afiseaza comenzile
+rosrun e folositoare => rulare scripturi
+ex. rosrun puppy_control script_name
+
+rosmsg show sensor_msgs/cameraInfo
+rosmsg show sensor_msgs/Image
+
+rospy.init_node("NUME_INFO",log_level=rospy.INFO)
+rospy.spin() tine nodul in viata la infinit
+

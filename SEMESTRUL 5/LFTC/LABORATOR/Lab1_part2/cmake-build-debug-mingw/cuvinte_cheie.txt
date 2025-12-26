@@ -1,0 +1,14 @@
+int
+double
+float
+void
+struct
+if
+else
+while
+for
+return
+cin
+cout
+main
+return

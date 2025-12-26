@@ -1,0 +1,7 @@
+<file> --> <States>\n-\n<Alphabet>\n-\n<Transitions>\n-\n<Initial_state>\n-\n<Final_states>
+<States> --> q0,q1,q2,q3
+<Alphabet> --> 0|1|2|3|4|5|6|7|8|9
+<Transitions> --> <Transition>\n<Transitions> | <Transition>
+<Transition> --> <States>,<States>,<Alphabet>
+<Initial_state> --> <States>
+<Final_states> --> <States> | <States>,<Final_states>

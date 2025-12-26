@@ -1,0 +1,13 @@
+﻿  Test.cpp
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(15,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(71,27): warning C4244: '=': conversion from 'double' to '_Ty', possible loss of data
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(71,27): warning C4244:         with
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(71,27): warning C4244:         [
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(71,27): warning C4244:             _Ty=int
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(71,27): warning C4244:         ]
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(100,27): warning C4244: '=': conversion from 'double' to '_Ty', possible loss of data
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(100,27): warning C4244:         with
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(100,27): warning C4244:         [
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(100,27): warning C4244:             _Ty=int
+C:\PPD\MPI\Exemple\Test235_1\Lab3\Test.cpp(100,27): warning C4244:         ]
+  Lab3.vcxproj -> C:\PPD\MPI\Exemple\Test235_1\Debug\Lab3.exe

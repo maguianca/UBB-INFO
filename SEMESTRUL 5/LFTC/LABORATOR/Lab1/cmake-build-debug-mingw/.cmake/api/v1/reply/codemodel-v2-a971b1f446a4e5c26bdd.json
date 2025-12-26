@@ -1,0 +1,105 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Lab1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Eroare1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Eroare1-Debug-a21a7b20a5ef242c8019.json",
+					"name" : "Eroare1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Eroare2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Eroare2-Debug-98ee97bf05d24e8bf092.json",
+					"name" : "Eroare2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab1-Debug-8ae9e75c77e11d88eed6.json",
+					"name" : "Lab1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Problema1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Problema1-Debug-152ddcac02e39cc9b79c.json",
+					"name" : "Problema1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Problema2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Problema2-Debug-ee31ac1d47fae4f6b9b7.json",
+					"name" : "Problema2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Problema3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Problema3-Debug-0d672eebc24a74d97430.json",
+					"name" : "Problema3",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/LFTC/Lab1/cmake-build-debug-mingw",
+		"source" : "C:/LFTC/Lab1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

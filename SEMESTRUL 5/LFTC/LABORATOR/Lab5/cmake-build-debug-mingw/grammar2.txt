@@ -1,0 +1,27 @@
+Program -> Imports Func
+Imports -> #include Header Imports | ε
+Header -> <iostream> | <math_h>
+Func -> Type id ( ParamList ) Block
+Type -> int | double | float | string
+ParamList -> Param ParamListPrime | ε
+ParamListPrime -> , Param ParamListPrime | ε
+Param -> Type id
+Block -> { StmtList }
+StmtList -> Stmt StmtList | ε
+Stmt -> Decl | Assign | IfStmt | WhileStmt | ForStmt | CallStmt | IOStmt
+Decl -> Type id ; | Type id = Expr ;
+Assign -> id = Expr ;
+CallStmt -> id ( ArgList ) ;
+ArgList -> Expr ArgListPrime | ε
+ArgListPrime -> , Expr ArgListPrime | ε
+IfStmt -> if ( Cond ) Block ElseBranch
+ElseBranch -> else Block | ε
+WhileStmt -> while ( Cond ) Block
+ForStmt -> for ( AssignFor ; Cond ; AssignFor ) Block
+AssignFor -> id = Expr
+IOStmt -> cin >> id ; | cout << Expr ; | cout << const << id ;
+Cond -> Expr RelOp Expr
+RelOp -> == | < | > | != | <= | >=
+Expr -> Expr + Term | Expr - Term | Term
+Term -> Term * Factor | Term / Factor | Term % Factor | Factor
+Factor -> ( Expr ) | id | const

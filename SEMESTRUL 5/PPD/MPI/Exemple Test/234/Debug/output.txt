@@ -1,0 +1,4 @@
+Cartier 1 temperatura 17.80
+Cartier 2 temperatura 19.30
+Cartier 3 temperatura 19.80
+medie oras 18.97

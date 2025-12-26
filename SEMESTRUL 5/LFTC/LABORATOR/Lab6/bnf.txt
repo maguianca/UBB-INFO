@@ -1,0 +1,21 @@
+<program> ::= <lista_instructiuni>
+<lista_instructiuni> ::= <instructiune> | <instructiune> <lista_instructiuni>
+<instructiune> ::= <declaratie> | <instructiune_citire> | <instructiune_scriere> | <atribuire>
+<declaratie> ::= int <ID>;
+<instructiune_citire>  ::= cin <lista_citire>;
+<lista_citire>        ::= >> <ID> | >> <ID> <lista_citire>
+<instructiune_scriere> ::= cout <lista_scriere>;
+<lista_scriere>        ::= << <ID> | << <ID> <lista_scriere>| << <element_scriere>| << <element_scriere> <lista_scriere>
+<element_scriere>      ::= <expresie> | endl
+<atribuire> ::= <ID> =<expresie>;
+<expresie> ::= <termen> | <expresie> + <termen> | <expresie> - <termen>
+<termen>   ::= <factor> | <termen> * <factor>
+<factor>   ::= <ID> | <numar_intreg> | (<expresie>)
+<ID> ::= <litera> | <litera><caractere>
+<caractere> ::= <litera> | <cifra> | _
+<numar_intreg> ::= <numar_natural> | -<numar_natural>
+<numar_natural> ::= <cifra> | <cifra_fara_zero><cifre>
+<cifre> ::= <cifra> | <cifra><cifre>
+<cifra> ::= 0|1|2|3|4|5|6|7|8|9
+<cifra_fara_zero> ::= 1|2|3|4|5|6|7|8|9
+<litera> ::= a|b|...|z|A|B|...|Z

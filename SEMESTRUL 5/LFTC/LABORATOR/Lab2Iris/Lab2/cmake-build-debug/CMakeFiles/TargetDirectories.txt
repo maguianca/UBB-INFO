@@ -1,0 +1,3 @@
+D:/UBB/anul3/sem1/LFTC/Lab2/cmake-build-debug/CMakeFiles/Lab2.dir
+D:/UBB/anul3/sem1/LFTC/Lab2/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/UBB/anul3/sem1/LFTC/Lab2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
