@@ -1,0 +1,3 @@
+email,password,expected_message
+"user_valid@example.com","parola_valida123","Contul tău"
+"user_invalid@example.com","parola_gresita","Datele introduse nu sunt corecte"

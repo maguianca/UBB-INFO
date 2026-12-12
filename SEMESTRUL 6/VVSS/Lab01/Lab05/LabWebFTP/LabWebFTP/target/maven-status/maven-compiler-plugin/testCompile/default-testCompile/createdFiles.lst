@@ -1,0 +1,9 @@
+webFTP\steps\serenity\RenamePageSteps.class
+webFTP\steps\serenity\CopyPageSteps.class
+webFTP\pages\CopyPage.class
+webFTP\features\AdditionalFeaturesTest.class
+webFTP\pages\SearchPage.class
+webFTP\steps\serenity\SearchPageSteps.class
+webFTP\steps\serenity\NewFilePageSteps.class
+webFTP\pages\RenamePage.class
+webFTP\pages\NewFilePage.class

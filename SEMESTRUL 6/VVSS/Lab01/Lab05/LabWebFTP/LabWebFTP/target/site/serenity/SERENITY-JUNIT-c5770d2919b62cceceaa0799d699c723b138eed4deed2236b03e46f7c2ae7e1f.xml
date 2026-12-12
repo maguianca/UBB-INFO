@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?><testsuite errors="1" failures="0" name="webOLX.features.scenario.OLXSearchScenarioTest" skipped="0" tests="1" time="2.68" timestamp="2026-05-07 03:14:42"><testcase classname="webOLX.features.scenario.OLXSearchScenarioTest" name="Search and filter scenario"><error message="Could not instantiate class org.openqa.selenium.chrome.ChromeDriver" type="net.thucydides.core.webdriver.DriverConfigurationError">Could not instantiate class org.openqa.selenium.chrome.ChromeDriver</error><system-err>Could not instantiate class org.openqa.selenium.chrome.ChromeDriver&#13;
+webOLX.steps.serenity.OLXUserSteps.navigates_to_olx(OLXUserSteps.java:21)&#13;
+webOLX.features.scenario.OLXSearchScenarioTest.search_and_filter_scenario(OLXSearchScenarioTest.java:23)&#13;
+</system-err></testcase></testsuite>

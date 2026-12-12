@@ -1,0 +1,7 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"AdditionalFeaturesTest","Create new file test","SUCCESS","2026-05-13T10:18:38.794+03:00[Europe/Athens]","0.0","25.35"
+"AdditionalFeaturesTest","Search file test","SUCCESS","2026-05-13T10:19:04.754+03:00[Europe/Athens]","0.0","27.62"
+"LoginEmptyUsernameTest","Login","SUCCESS","2026-05-13T10:21:41.174+03:00[Europe/Athens]","0.0","11.3"
+"LoginInvalidServerParameterizedTest","Login","SUCCESS","2026-05-13T10:22:29.138+03:00[Europe/Athens]","0.0","15.74"
+"LoginInvalidServerParameterizedTest","Login","SUCCESS","2026-05-13T10:22:29.138+03:00[Europe/Athens]","0.0","14.89"
+"LoginInvalidServerTest","Login","SUCCESS","2026-05-13T10:22:29.276+03:00[Europe/Athens]","0.0","18.7"

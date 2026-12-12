@@ -1,0 +1,70 @@
+-------------------------------------------------------------------------------
+Test set: webFTP.features.login.valid.LoginTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 7.14 sec <<< FAILURE! - in webFTP.features.login.valid.LoginTest
+login(webFTP.features.login.valid.LoginTest)  Time elapsed: 6.846 sec  <<< ERROR!
+net.thucydides.core.webdriver.DriverConfigurationError: Could not instantiate class org.openqa.selenium.chrome.ChromeDriver
+	at webFTP.features.login.valid.LoginTest.login(LoginTest.java:35)
+Caused by: net.thucydides.core.webdriver.DriverConfigurationError: 
+Could not instantiate new WebDriver instance of type class org.openqa.selenium.chrome.ChromeDriver (session not created: This version of ChromeDriver only supports Chrome version 135
+Current browser version is 147.0.7727.138 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'ANCA-LAPTOP', ip: '192.168.1.129', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_432'
+Driver info: driver.version: ProvideNewDriver
+remote stacktrace: 	GetHandleVerifier [0x00C880E3+60707]
+	GetHandleVerifier [0x00C88124+60772]
+	(No symbol) [0x00AB0683]
+	(No symbol) [0x00AE9DFB]
+	(No symbol) [0x00AE8E19]
+	(No symbol) [0x00AE3DFE]
+	(No symbol) [0x00ADF4A9]
+	(No symbol) [0x00B28D63]
+	(No symbol) [0x00B2877A]
+	(No symbol) [0x00B1CE46]
+	(No symbol) [0x00AEC5D3]
+	(No symbol) [0x00AED424]
+	GetHandleVerifier [0x00ECBBC3+2435075]
+	GetHandleVerifier [0x00EC7163+2416035]
+	GetHandleVerifier [0x00EE350C+2531660]
+	GetHandleVerifier [0x00C9F1B5+155125]
+	GetHandleVerifier [0x00CA5B5D+182173]
+	GetHandleVerifier [0x00C8F9B8+91640]
+	GetHandleVerifier [0x00C8FB60+92064]
+	GetHandleVerifier [0x00C7A620+4704]
+	BaseThreadInitThunk [0x76D55D49+25]
+	RtlInitializeExceptionChain [0x778FD83B+107]
+	RtlGetAppContainerNamedObjectPath [0x778FD7C1+561]
+). See below for more details.
+	at webFTP.features.login.valid.LoginTest.login(LoginTest.java:35)
+Caused by: org.openqa.selenium.SessionNotCreatedException: 
+session not created: This version of ChromeDriver only supports Chrome version 135
+Current browser version is 147.0.7727.138 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'ANCA-LAPTOP', ip: '192.168.1.129', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_432'
+Driver info: driver.version: ProvideNewDriver
+remote stacktrace: 	GetHandleVerifier [0x00C880E3+60707]
+	GetHandleVerifier [0x00C88124+60772]
+	(No symbol) [0x00AB0683]
+	(No symbol) [0x00AE9DFB]
+	(No symbol) [0x00AE8E19]
+	(No symbol) [0x00AE3DFE]
+	(No symbol) [0x00ADF4A9]
+	(No symbol) [0x00B28D63]
+	(No symbol) [0x00B2877A]
+	(No symbol) [0x00B1CE46]
+	(No symbol) [0x00AEC5D3]
+	(No symbol) [0x00AED424]
+	GetHandleVerifier [0x00ECBBC3+2435075]
+	GetHandleVerifier [0x00EC7163+2416035]
+	GetHandleVerifier [0x00EE350C+2531660]
+	GetHandleVerifier [0x00C9F1B5+155125]
+	GetHandleVerifier [0x00CA5B5D+182173]
+	GetHandleVerifier [0x00C8F9B8+91640]
+	GetHandleVerifier [0x00C8FB60+92064]
+	GetHandleVerifier [0x00C7A620+4704]
+	BaseThreadInitThunk [0x76D55D49+25]
+	RtlInitializeExceptionChain [0x778FD83B+107]
+	RtlGetAppContainerNamedObjectPath [0x778FD7C1+561]
+
+	at webFTP.features.login.valid.LoginTest.login(LoginTest.java:35)
+

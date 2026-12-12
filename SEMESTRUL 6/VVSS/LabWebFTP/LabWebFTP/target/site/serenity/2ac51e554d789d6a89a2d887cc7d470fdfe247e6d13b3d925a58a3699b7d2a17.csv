@@ -1,0 +1,4 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"LoginEmptyPasswordTest","Login","SUCCESS","2026-05-13T10:21:40.999+03:00[Europe/Athens]","0.0","16.5"
+"LoginParameterizedTest","Login","SUCCESS","2026-05-13T10:23:06.46+03:00[Europe/Athens]","0.0","11.52"
+"LoginTest","Login","SUCCESS","2026-05-13T10:23:06.639+03:00[Europe/Athens]","0.0","7.62"
