@@ -1,4 +1,4 @@
-Repository: **[maguianca/VVSS](https://github.com/maguianca/VVSS)** 
+Repositories: **[maguianca/VVSS](https://github.com/maguianca/VVSS)** and 
             **[maguianca/VVSS-Mockito](https://github.com/maguianca/VVSS-Mockito)** 
 
   * [`lab1`](https://github.com/maguianca/VVSS/tree/lab1)
